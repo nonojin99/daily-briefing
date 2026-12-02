@@ -1,8 +1,8 @@
 {
-  "analyzed_at": "2026-12-01T10:28:21.848103+00:00",
+  "analyzed_at": "2026-12-02T17:17:42.803841+00:00",
   "focus": {
     "name": "Dashboard",
-    "days_idle": 42,
+    "days_idle": 43,
     "last_push": "2026-10-20",
     "description": "",
     "url": "https://github.com/nonojin99/Dashboard",
@@ -16,10 +16,55 @@
   "total_tracked": 6,
   "total_repos": 41,
   "buckets": {
+    "active": [
+      {
+        "name": "daily-briefing",
+        "days_idle": 1,
+        "last_push": "2026-12-01",
+        "description": "",
+        "url": "https://github.com/nonojin99/daily-briefing",
+        "topics": [
+          "active"
+        ],
+        "archived": false,
+        "zone": "active",
+        "zone_label": "진행 중"
+      },
+      {
+        "name": "Royale",
+        "days_idle": 0,
+        "last_push": "2026-12-02",
+        "description": "",
+        "url": "https://github.com/nonojin99/Royale",
+        "topics": [
+          "active"
+        ],
+        "archived": false,
+        "commit_count": 1,
+        "recent_messages": [
+          "ci+test: CI 복구 — pnpm 버전 충돌, shared 선빌드, E2E를 방 흐름에 맞춤"
+        ],
+        "zone": "active",
+        "zone_label": "진행 중"
+      },
+      {
+        "name": "Daily-Card-News",
+        "days_idle": 0,
+        "last_push": "2026-12-02",
+        "description": "",
+        "url": "https://github.com/nonojin99/Daily-Card-News",
+        "topics": [
+          "active"
+        ],
+        "archived": false,
+        "zone": "active",
+        "zone_label": "진행 중"
+      }
+    ],
     "danger": [
       {
         "name": "gs-201c499f",
-        "days_idle": 97,
+        "days_idle": 98,
         "last_push": "2026-08-26",
         "description": "",
         "url": "https://github.com/nonojin99/gs-201c499f",
@@ -31,21 +76,8 @@
         "zone_label": "되살릴지 접을지 결정할 때"
       },
       {
-        "name": "Royale",
-        "days_idle": 85,
-        "last_push": "2026-09-07",
-        "description": "",
-        "url": "https://github.com/nonojin99/Royale",
-        "topics": [
-          "active"
-        ],
-        "archived": false,
-        "zone": "danger",
-        "zone_label": "되살릴지 접을지 결정할 때"
-      },
-      {
         "name": "daily-games",
-        "days_idle": 78,
+        "days_idle": 79,
         "last_push": "2026-09-14",
         "description": "",
         "url": "https://github.com/nonojin99/daily-games",
@@ -58,7 +90,7 @@
       },
       {
         "name": "Dashboard",
-        "days_idle": 42,
+        "days_idle": 43,
         "last_push": "2026-10-20",
         "description": "",
         "url": "https://github.com/nonojin99/Dashboard",
@@ -68,34 +100,6 @@
         "archived": false,
         "zone": "danger",
         "zone_label": "되살릴지 접을지 결정할 때"
-      }
-    ],
-    "active": [
-      {
-        "name": "daily-briefing",
-        "days_idle": 1,
-        "last_push": "2026-11-30",
-        "description": "",
-        "url": "https://github.com/nonojin99/daily-briefing",
-        "topics": [
-          "active"
-        ],
-        "archived": false,
-        "zone": "active",
-        "zone_label": "진행 중"
-      },
-      {
-        "name": "Daily-Card-News",
-        "days_idle": 0,
-        "last_push": "2026-12-01",
-        "description": "",
-        "url": "https://github.com/nonojin99/Daily-Card-News",
-        "topics": [
-          "active"
-        ],
-        "archived": false,
-        "zone": "active",
-        "zone_label": "진행 중"
       }
     ]
   }
