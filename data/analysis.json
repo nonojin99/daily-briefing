@@ -1,8 +1,8 @@
 {
-  "analyzed_at": "2026-12-03T21:23:20.305335+00:00",
+  "analyzed_at": "2026-12-04T10:57:37.500746+00:00",
   "focus": {
     "name": "Dashboard",
-    "days_idle": 44,
+    "days_idle": 45,
     "last_push": "2026-10-20",
     "description": "",
     "url": "https://github.com/nonojin99/Dashboard",
@@ -35,11 +35,11 @@
         "zone_label": "진행 중"
       },
       {
-        "name": "daily-briefing",
-        "days_idle": 1,
-        "last_push": "2026-12-02",
+        "name": "Daily-Card-News",
+        "days_idle": 0,
+        "last_push": "2026-12-04",
         "description": "",
-        "url": "https://github.com/nonojin99/daily-briefing",
+        "url": "https://github.com/nonojin99/Daily-Card-News",
         "topics": [
           "active"
         ],
@@ -48,11 +48,11 @@
         "zone_label": "진행 중"
       },
       {
-        "name": "Daily-Card-News",
+        "name": "daily-briefing",
         "days_idle": 0,
         "last_push": "2026-12-03",
         "description": "",
-        "url": "https://github.com/nonojin99/Daily-Card-News",
+        "url": "https://github.com/nonojin99/daily-briefing",
         "topics": [
           "active"
         ],
@@ -64,7 +64,7 @@
     "danger": [
       {
         "name": "gs-201c499f",
-        "days_idle": 99,
+        "days_idle": 100,
         "last_push": "2026-08-26",
         "description": "",
         "url": "https://github.com/nonojin99/gs-201c499f",
@@ -77,7 +77,7 @@
       },
       {
         "name": "daily-games",
-        "days_idle": 80,
+        "days_idle": 81,
         "last_push": "2026-09-14",
         "description": "",
         "url": "https://github.com/nonojin99/daily-games",
@@ -90,7 +90,7 @@
       },
       {
         "name": "Dashboard",
-        "days_idle": 44,
+        "days_idle": 45,
         "last_push": "2026-10-20",
         "description": "",
         "url": "https://github.com/nonojin99/Dashboard",
