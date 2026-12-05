@@ -1,5 +1,5 @@
 {
-  "analyzed_at": "2026-12-04T10:57:37.500746+00:00",
+  "analyzed_at": "2026-12-05T03:27:06.370739+00:00",
   "focus": {
     "name": "Dashboard",
     "days_idle": 45,
@@ -14,12 +14,12 @@
     "zone_label": "되살릴지 접을지 결정할 때"
   },
   "total_tracked": 6,
-  "total_repos": 41,
+  "total_repos": 42,
   "buckets": {
     "active": [
       {
         "name": "Royale",
-        "days_idle": 1,
+        "days_idle": 2,
         "last_push": "2026-12-02",
         "description": "",
         "url": "https://github.com/nonojin99/Royale",
@@ -50,7 +50,7 @@
       {
         "name": "daily-briefing",
         "days_idle": 0,
-        "last_push": "2026-12-03",
+        "last_push": "2026-12-04",
         "description": "",
         "url": "https://github.com/nonojin99/daily-briefing",
         "topics": [
