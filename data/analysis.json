@@ -1,8 +1,8 @@
 {
-  "analyzed_at": "2026-12-06T03:03:27.836730+00:00",
+  "analyzed_at": "2026-12-07T03:05:46.313224+00:00",
   "focus": {
     "name": "Dashboard",
-    "days_idle": 46,
+    "days_idle": 47,
     "last_push": "2026-10-20",
     "description": "",
     "url": "https://github.com/nonojin99/Dashboard",
@@ -14,12 +14,12 @@
     "zone_label": "되살릴지 접을지 결정할 때"
   },
   "total_tracked": 6,
-  "total_repos": 43,
+  "total_repos": 44,
   "buckets": {
     "resting": [
       {
         "name": "Royale",
-        "days_idle": 3,
+        "days_idle": 4,
         "last_push": "2026-12-02",
         "description": "",
         "url": "https://github.com/nonojin99/Royale",
@@ -38,7 +38,7 @@
     "danger": [
       {
         "name": "gs-201c499f",
-        "days_idle": 101,
+        "days_idle": 102,
         "last_push": "2026-08-26",
         "description": "",
         "url": "https://github.com/nonojin99/gs-201c499f",
@@ -51,7 +51,7 @@
       },
       {
         "name": "daily-games",
-        "days_idle": 82,
+        "days_idle": 83,
         "last_push": "2026-09-14",
         "description": "",
         "url": "https://github.com/nonojin99/daily-games",
@@ -64,7 +64,7 @@
       },
       {
         "name": "Dashboard",
-        "days_idle": 46,
+        "days_idle": 47,
         "last_push": "2026-10-20",
         "description": "",
         "url": "https://github.com/nonojin99/Dashboard",
@@ -78,11 +78,11 @@
     ],
     "active": [
       {
-        "name": "Daily-Card-News",
-        "days_idle": 0,
-        "last_push": "2026-12-05",
+        "name": "daily-briefing",
+        "days_idle": 1,
+        "last_push": "2026-12-06",
         "description": "",
-        "url": "https://github.com/nonojin99/Daily-Card-News",
+        "url": "https://github.com/nonojin99/daily-briefing",
         "topics": [
           "active"
         ],
@@ -91,11 +91,11 @@
         "zone_label": "진행 중"
       },
       {
-        "name": "daily-briefing",
+        "name": "Daily-Card-News",
         "days_idle": 0,
-        "last_push": "2026-12-05",
+        "last_push": "2026-12-06",
         "description": "",
-        "url": "https://github.com/nonojin99/daily-briefing",
+        "url": "https://github.com/nonojin99/Daily-Card-News",
         "topics": [
           "active"
         ],
