@@ -1,8 +1,8 @@
 {
-  "analyzed_at": "2026-12-08T07:27:29.655828+00:00",
+  "analyzed_at": "2026-12-09T06:31:01.298325+00:00",
   "focus": {
     "name": "Dashboard",
-    "days_idle": 48,
+    "days_idle": 49,
     "last_push": "2026-10-20",
     "description": "",
     "url": "https://github.com/nonojin99/Dashboard",
@@ -19,7 +19,7 @@
     "resting": [
       {
         "name": "Royale",
-        "days_idle": 5,
+        "days_idle": 6,
         "last_push": "2026-12-02",
         "description": "",
         "url": "https://github.com/nonojin99/Royale",
@@ -38,7 +38,7 @@
     "danger": [
       {
         "name": "gs-201c499f",
-        "days_idle": 103,
+        "days_idle": 104,
         "last_push": "2026-08-26",
         "description": "",
         "url": "https://github.com/nonojin99/gs-201c499f",
@@ -51,7 +51,7 @@
       },
       {
         "name": "daily-games",
-        "days_idle": 85,
+        "days_idle": 86,
         "last_push": "2026-09-14",
         "description": "",
         "url": "https://github.com/nonojin99/daily-games",
@@ -64,7 +64,7 @@
       },
       {
         "name": "Dashboard",
-        "days_idle": 48,
+        "days_idle": 49,
         "last_push": "2026-10-20",
         "description": "",
         "url": "https://github.com/nonojin99/Dashboard",
@@ -78,11 +78,11 @@
     ],
     "active": [
       {
-        "name": "daily-briefing",
-        "days_idle": 1,
-        "last_push": "2026-12-07",
+        "name": "Daily-Card-News",
+        "days_idle": 0,
+        "last_push": "2026-12-09",
         "description": "",
-        "url": "https://github.com/nonojin99/daily-briefing",
+        "url": "https://github.com/nonojin99/Daily-Card-News",
         "topics": [
           "active"
         ],
@@ -91,11 +91,11 @@
         "zone_label": "진행 중"
       },
       {
-        "name": "Daily-Card-News",
+        "name": "daily-briefing",
         "days_idle": 0,
         "last_push": "2026-12-08",
         "description": "",
-        "url": "https://github.com/nonojin99/Daily-Card-News",
+        "url": "https://github.com/nonojin99/daily-briefing",
         "topics": [
           "active"
         ],
