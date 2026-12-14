@@ -1,8 +1,8 @@
 {
-  "analyzed_at": "2026-12-13T09:29:14.802900+00:00",
+  "analyzed_at": "2026-12-14T09:53:34.747488+00:00",
   "focus": {
     "name": "Royale",
-    "days_idle": 10,
+    "days_idle": 11,
     "last_push": "2026-12-02",
     "description": "",
     "url": "https://github.com/nonojin99/Royale",
@@ -19,7 +19,7 @@
     "danger": [
       {
         "name": "gs-201c499f",
-        "days_idle": 109,
+        "days_idle": 110,
         "last_push": "2026-08-26",
         "description": "",
         "url": "https://github.com/nonojin99/gs-201c499f",
@@ -32,7 +32,7 @@
       },
       {
         "name": "daily-games",
-        "days_idle": 90,
+        "days_idle": 91,
         "last_push": "2026-09-14",
         "description": "",
         "url": "https://github.com/nonojin99/daily-games",
@@ -45,7 +45,7 @@
       },
       {
         "name": "Dashboard",
-        "days_idle": 53,
+        "days_idle": 55,
         "last_push": "2026-10-20",
         "description": "",
         "url": "https://github.com/nonojin99/Dashboard",
@@ -60,7 +60,7 @@
     "warning": [
       {
         "name": "Royale",
-        "days_idle": 10,
+        "days_idle": 11,
         "last_push": "2026-12-02",
         "description": "",
         "url": "https://github.com/nonojin99/Royale",
@@ -74,11 +74,11 @@
     ],
     "active": [
       {
-        "name": "Daily-Card-News",
-        "days_idle": 0,
+        "name": "daily-briefing",
+        "days_idle": 1,
         "last_push": "2026-12-13",
         "description": "",
-        "url": "https://github.com/nonojin99/Daily-Card-News",
+        "url": "https://github.com/nonojin99/daily-briefing",
         "topics": [
           "active"
         ],
@@ -87,11 +87,11 @@
         "zone_label": "진행 중"
       },
       {
-        "name": "daily-briefing",
+        "name": "Daily-Card-News",
         "days_idle": 0,
-        "last_push": "2026-12-12",
+        "last_push": "2026-12-14",
         "description": "",
-        "url": "https://github.com/nonojin99/daily-briefing",
+        "url": "https://github.com/nonojin99/Daily-Card-News",
         "topics": [
           "active"
         ],
