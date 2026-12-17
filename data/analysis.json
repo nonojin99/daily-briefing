@@ -1,8 +1,8 @@
 {
-  "analyzed_at": "2026-12-16T09:43:26.447826+00:00",
+  "analyzed_at": "2026-12-17T02:06:07.821063+00:00",
   "focus": {
     "name": "Royale",
-    "days_idle": 13,
+    "days_idle": 14,
     "last_push": "2026-12-02",
     "description": "",
     "url": "https://github.com/nonojin99/Royale",
@@ -20,7 +20,7 @@
       {
         "name": "Daily-Card-News",
         "days_idle": 0,
-        "last_push": "2026-12-16",
+        "last_push": "2026-12-17",
         "description": "",
         "url": "https://github.com/nonojin99/Daily-Card-News",
         "topics": [
@@ -38,7 +38,7 @@
       {
         "name": "daily-briefing",
         "days_idle": 0,
-        "last_push": "2026-12-15",
+        "last_push": "2026-12-16",
         "description": "",
         "url": "https://github.com/nonojin99/daily-briefing",
         "topics": [
@@ -78,7 +78,7 @@
       },
       {
         "name": "Dashboard",
-        "days_idle": 56,
+        "days_idle": 57,
         "last_push": "2026-10-20",
         "description": "",
         "url": "https://github.com/nonojin99/Dashboard",
@@ -93,7 +93,7 @@
     "warning": [
       {
         "name": "Royale",
-        "days_idle": 13,
+        "days_idle": 14,
         "last_push": "2026-12-02",
         "description": "",
         "url": "https://github.com/nonojin99/Royale",
