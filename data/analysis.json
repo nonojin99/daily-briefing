@@ -1,8 +1,8 @@
 {
-  "analyzed_at": "2026-12-24T02:18:15.709304+00:00",
+  "analyzed_at": "2026-12-25T02:14:22.036859+00:00",
   "focus": {
     "name": "Royale",
-    "days_idle": 21,
+    "days_idle": 22,
     "last_push": "2026-12-02",
     "description": "",
     "url": "https://github.com/nonojin99/Royale",
@@ -10,8 +10,8 @@
       "active"
     ],
     "archived": false,
-    "zone": "warning",
-    "zone_label": "슬슬 잊혀지는 중"
+    "zone": "danger",
+    "zone_label": "되살릴지 접을지 결정할 때"
   },
   "total_tracked": 6,
   "total_repos": 47,
@@ -19,7 +19,7 @@
     "danger": [
       {
         "name": "gs-201c499f",
-        "days_idle": 119,
+        "days_idle": 120,
         "last_push": "2026-08-26",
         "description": "",
         "url": "https://github.com/nonojin99/gs-201c499f",
@@ -32,7 +32,7 @@
       },
       {
         "name": "daily-games",
-        "days_idle": 100,
+        "days_idle": 101,
         "last_push": "2026-09-14",
         "description": "",
         "url": "https://github.com/nonojin99/daily-games",
@@ -45,7 +45,7 @@
       },
       {
         "name": "Dashboard",
-        "days_idle": 64,
+        "days_idle": 65,
         "last_push": "2026-10-20",
         "description": "",
         "url": "https://github.com/nonojin99/Dashboard",
@@ -55,12 +55,10 @@
         "archived": false,
         "zone": "danger",
         "zone_label": "되살릴지 접을지 결정할 때"
-      }
-    ],
-    "warning": [
+      },
       {
         "name": "Royale",
-        "days_idle": 21,
+        "days_idle": 22,
         "last_push": "2026-12-02",
         "description": "",
         "url": "https://github.com/nonojin99/Royale",
@@ -68,17 +66,17 @@
           "active"
         ],
         "archived": false,
-        "zone": "warning",
-        "zone_label": "슬슬 잊혀지는 중"
+        "zone": "danger",
+        "zone_label": "되살릴지 접을지 결정할 때"
       }
     ],
     "active": [
       {
-        "name": "daily-briefing",
-        "days_idle": 1,
-        "last_push": "2026-12-23",
+        "name": "Daily-Card-News",
+        "days_idle": 0,
+        "last_push": "2026-12-24",
         "description": "",
-        "url": "https://github.com/nonojin99/daily-briefing",
+        "url": "https://github.com/nonojin99/Daily-Card-News",
         "topics": [
           "active"
         ],
@@ -87,11 +85,11 @@
         "zone_label": "진행 중"
       },
       {
-        "name": "Daily-Card-News",
+        "name": "daily-briefing",
         "days_idle": 0,
         "last_push": "2026-12-24",
         "description": "",
-        "url": "https://github.com/nonojin99/Daily-Card-News",
+        "url": "https://github.com/nonojin99/daily-briefing",
         "topics": [
           "active"
         ],

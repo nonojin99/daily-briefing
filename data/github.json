@@ -1,23 +1,10 @@
 {
-  "collected_at": "2026-12-24T02:18:11.621169+00:00",
+  "collected_at": "2026-12-25T02:14:17.702945+00:00",
   "period_days": 7,
   "active": [
     {
-      "name": "home-dashboard",
-      "days_idle": 0,
-      "last_push": "2026-12-23",
-      "description": "",
-      "url": "https://github.com/nonojin99/home-dashboard",
-      "topics": [],
-      "archived": false,
-      "commit_count": 1,
-      "recent_messages": [
-        "안드로이드 위젯용 site/widget.json 추가 (최근 84㎡ 실거래·신고가 대비 싼 거래) (#1)"
-      ]
-    },
-    {
       "name": "desktop-battle",
-      "days_idle": 2,
+      "days_idle": 3,
       "last_push": "2026-12-22",
       "description": "닻줄 기사단 vs 구름고래 — WPF 투명 오버레이 데스크톱 전투 애니메이션",
       "url": "https://github.com/nonojin99/desktop-battle",
@@ -32,7 +19,7 @@
   "dormant": [
     {
       "name": "Plasma-Simulation-For-me",
-      "days_idle": 218,
+      "days_idle": 219,
       "last_push": "2026-05-19",
       "description": "",
       "url": "https://github.com/nonojin99/Plasma-Simulation-For-me",
@@ -41,7 +28,7 @@
     },
     {
       "name": "Spotfire-",
-      "days_idle": 217,
+      "days_idle": 218,
       "last_push": "2026-05-20",
       "description": "Spotfire 추출기",
       "url": "https://github.com/nonojin99/Spotfire-",
@@ -50,7 +37,7 @@
     },
     {
       "name": "Tower-Game",
-      "days_idle": 211,
+      "days_idle": 212,
       "last_push": "2026-05-27",
       "description": "",
       "url": "https://github.com/nonojin99/Tower-Game",
@@ -59,7 +46,7 @@
     },
     {
       "name": "PM-Schedule-dash_-md",
-      "days_idle": 211,
+      "days_idle": 212,
       "last_push": "2026-05-26",
       "description": "",
       "url": "https://github.com/nonojin99/PM-Schedule-dash_-md",
@@ -68,7 +55,7 @@
     },
     {
       "name": "mumyeonghang-TRPG",
-      "days_idle": 188,
+      "days_idle": 189,
       "last_push": "2026-06-18",
       "description": "mumyeonghang TRPG ver",
       "url": "https://github.com/nonojin99/mumyeonghang-TRPG",
@@ -77,7 +64,7 @@
     },
     {
       "name": "Caterpiller-Territory-Game",
-      "days_idle": 152,
+      "days_idle": 153,
       "last_push": "2026-07-24",
       "description": "",
       "url": "https://github.com/nonojin99/Caterpiller-Territory-Game",
@@ -86,7 +73,7 @@
     },
     {
       "name": "solid-octo-doodle",
-      "days_idle": 149,
+      "days_idle": 150,
       "last_push": "2026-07-27",
       "description": "",
       "url": "https://github.com/nonojin99/solid-octo-doodle",
@@ -95,10 +82,28 @@
     },
     {
       "name": "Pendulum",
-      "days_idle": 146,
+      "days_idle": 147,
       "last_push": "2026-07-30",
       "description": "",
       "url": "https://github.com/nonojin99/Pendulum",
+      "topics": [],
+      "archived": false
+    },
+    {
+      "name": "Apartment-Monitor",
+      "days_idle": 143,
+      "last_push": "2026-08-04",
+      "description": "",
+      "url": "https://github.com/nonojin99/Apartment-Monitor",
+      "topics": [],
+      "archived": false
+    },
+    {
+      "name": "Character-Chess",
+      "days_idle": 142,
+      "last_push": "2026-08-04",
+      "description": "",
+      "url": "https://github.com/nonojin99/Character-Chess",
       "topics": [],
       "archived": false
     },
@@ -112,26 +117,8 @@
       "archived": false
     },
     {
-      "name": "Apartment-Monitor",
-      "days_idle": 142,
-      "last_push": "2026-08-04",
-      "description": "",
-      "url": "https://github.com/nonojin99/Apartment-Monitor",
-      "topics": [],
-      "archived": false
-    },
-    {
-      "name": "Character-Chess",
-      "days_idle": 141,
-      "last_push": "2026-08-04",
-      "description": "",
-      "url": "https://github.com/nonojin99/Character-Chess",
-      "topics": [],
-      "archived": false
-    },
-    {
       "name": "mumyeonghaeng",
-      "days_idle": 128,
+      "days_idle": 129,
       "last_push": "2026-08-17",
       "description": "",
       "url": "https://github.com/nonojin99/mumyeonghaeng",
@@ -140,7 +127,7 @@
     },
     {
       "name": "NightObservatory",
-      "days_idle": 124,
+      "days_idle": 125,
       "last_push": "2026-08-21",
       "description": "",
       "url": "https://github.com/nonojin99/NightObservatory",
@@ -149,7 +136,7 @@
     },
     {
       "name": "Semi-Layer",
-      "days_idle": 122,
+      "days_idle": 123,
       "last_push": "2026-08-23",
       "description": "",
       "url": "https://github.com/nonojin99/Semi-Layer",
@@ -158,7 +145,7 @@
     },
     {
       "name": "Physical-Puzzle",
-      "days_idle": 120,
+      "days_idle": 121,
       "last_push": "2026-08-25",
       "description": "",
       "url": "https://github.com/nonojin99/Physical-Puzzle",
@@ -167,7 +154,7 @@
     },
     {
       "name": "gs-201c499f",
-      "days_idle": 119,
+      "days_idle": 120,
       "last_push": "2026-08-26",
       "description": "",
       "url": "https://github.com/nonojin99/gs-201c499f",
@@ -178,7 +165,7 @@
     },
     {
       "name": "Poop-Dodge",
-      "days_idle": 119,
+      "days_idle": 120,
       "last_push": "2026-08-26",
       "description": "",
       "url": "https://github.com/nonojin99/Poop-Dodge",
@@ -187,7 +174,7 @@
     },
     {
       "name": "Fortress",
-      "days_idle": 119,
+      "days_idle": 120,
       "last_push": "2026-08-26",
       "description": "강철 포화 (TankFort) — Fortress-style 2D tank artillery game with destructible terrain, cartoon tanks, and Supabase online multiplayer.",
       "url": "https://github.com/nonojin99/Fortress",
@@ -196,7 +183,7 @@
     },
     {
       "name": "Leaf-io",
-      "days_idle": 119,
+      "days_idle": 120,
       "last_push": "2026-08-26",
       "description": "",
       "url": "https://github.com/nonojin99/Leaf-io",
@@ -205,7 +192,7 @@
     },
     {
       "name": "constellation-voyage",
-      "days_idle": 119,
+      "days_idle": 120,
       "last_push": "2026-08-26",
       "description": "가상 별자리 투어",
       "url": "https://github.com/nonojin99/constellation-voyage",
@@ -214,7 +201,7 @@
     },
     {
       "name": "Brick-breakers",
-      "days_idle": 119,
+      "days_idle": 120,
       "last_push": "2026-08-26",
       "description": "",
       "url": "https://github.com/nonojin99/Brick-breakers",
@@ -223,7 +210,7 @@
     },
     {
       "name": "billiards",
-      "days_idle": 119,
+      "days_idle": 120,
       "last_push": "2026-08-26",
       "description": "",
       "url": "https://github.com/nonojin99/billiards",
@@ -232,7 +219,7 @@
     },
     {
       "name": "Beat",
-      "days_idle": 119,
+      "days_idle": 120,
       "last_push": "2026-08-26",
       "description": "",
       "url": "https://github.com/nonojin99/Beat",
@@ -241,7 +228,7 @@
     },
     {
       "name": "pomingpu",
-      "days_idle": 119,
+      "days_idle": 120,
       "last_push": "2026-08-26",
       "description": "",
       "url": "https://github.com/nonojin99/pomingpu",
@@ -250,7 +237,7 @@
     },
     {
       "name": "-",
-      "days_idle": 118,
+      "days_idle": 119,
       "last_push": "2026-08-27",
       "description": "",
       "url": "https://github.com/nonojin99/-",
@@ -259,7 +246,7 @@
     },
     {
       "name": "brave-prairie-cap-tulip",
-      "days_idle": 118,
+      "days_idle": 119,
       "last_push": "2026-08-27",
       "description": "",
       "url": "https://github.com/nonojin99/brave-prairie-cap-tulip",
@@ -268,7 +255,7 @@
     },
     {
       "name": "Simulation",
-      "days_idle": 113,
+      "days_idle": 114,
       "last_push": "2026-09-01",
       "description": "",
       "url": "https://github.com/nonojin99/Simulation",
@@ -277,7 +264,7 @@
     },
     {
       "name": "Stack",
-      "days_idle": 110,
+      "days_idle": 111,
       "last_push": "2026-09-04",
       "description": "",
       "url": "https://github.com/nonojin99/Stack",
@@ -286,7 +273,7 @@
     },
     {
       "name": "honey-pop",
-      "days_idle": 109,
+      "days_idle": 110,
       "last_push": "2026-09-05",
       "description": "",
       "url": "https://github.com/nonojin99/honey-pop",
@@ -295,7 +282,7 @@
     },
     {
       "name": "Janggi",
-      "days_idle": 106,
+      "days_idle": 107,
       "last_push": "2026-09-08",
       "description": "",
       "url": "https://github.com/nonojin99/Janggi",
@@ -304,7 +291,7 @@
     },
     {
       "name": "daily-games",
-      "days_idle": 100,
+      "days_idle": 101,
       "last_push": "2026-09-14",
       "description": "",
       "url": "https://github.com/nonojin99/daily-games",
@@ -315,7 +302,7 @@
     },
     {
       "name": "Macro",
-      "days_idle": 91,
+      "days_idle": 92,
       "last_push": "2026-09-24",
       "description": "",
       "url": "https://github.com/nonojin99/Macro",
@@ -324,7 +311,7 @@
     },
     {
       "name": "weekly-games",
-      "days_idle": 64,
+      "days_idle": 65,
       "last_push": "2026-10-20",
       "description": "",
       "url": "https://github.com/nonojin99/weekly-games",
@@ -333,7 +320,7 @@
     },
     {
       "name": "Dashboard",
-      "days_idle": 64,
+      "days_idle": 65,
       "last_push": "2026-10-20",
       "description": "",
       "url": "https://github.com/nonojin99/Dashboard",
@@ -344,7 +331,7 @@
     },
     {
       "name": "claude-code-guide-ko",
-      "days_idle": 29,
+      "days_idle": 30,
       "last_push": "2026-11-24",
       "description": "",
       "url": "https://github.com/nonojin99/claude-code-guide-ko",
@@ -353,7 +340,7 @@
     },
     {
       "name": "AX-Command-center",
-      "days_idle": 27,
+      "days_idle": 28,
       "last_push": "2026-11-26",
       "description": "",
       "url": "https://github.com/nonojin99/AX-Command-center",
@@ -362,7 +349,7 @@
     },
     {
       "name": "Royale",
-      "days_idle": 21,
+      "days_idle": 22,
       "last_push": "2026-12-02",
       "description": "",
       "url": "https://github.com/nonojin99/Royale",
@@ -373,7 +360,7 @@
     },
     {
       "name": "gemini",
-      "days_idle": 19,
+      "days_idle": 20,
       "last_push": "2026-12-04",
       "description": "",
       "url": "https://github.com/nonojin99/gemini",
@@ -382,7 +369,7 @@
     },
     {
       "name": "monitoring-tool",
-      "days_idle": 17,
+      "days_idle": 18,
       "last_push": "2026-12-06",
       "description": "",
       "url": "https://github.com/nonojin99/monitoring-tool",
@@ -391,7 +378,7 @@
     },
     {
       "name": "story-map",
-      "days_idle": 16,
+      "days_idle": 17,
       "last_push": "2026-12-07",
       "description": "",
       "url": "https://github.com/nonojin99/story-map",
@@ -400,7 +387,7 @@
     },
     {
       "name": "asset-manager",
-      "days_idle": 9,
+      "days_idle": 10,
       "last_push": "2026-12-14",
       "description": "",
       "url": "https://github.com/nonojin99/asset-manager",
@@ -409,7 +396,7 @@
     },
     {
       "name": "slide-brush",
-      "days_idle": 2,
+      "days_idle": 3,
       "last_push": "2026-12-21",
       "description": "미끄럼 붓 - sliding paint-roller puzzle (Android via Capacitor)",
       "url": "https://github.com/nonojin99/slide-brush",
@@ -417,14 +404,21 @@
       "archived": false
     },
     {
-      "name": "daily-briefing",
+      "name": "home-dashboard",
       "days_idle": 1,
       "last_push": "2026-12-23",
       "description": "",
-      "url": "https://github.com/nonojin99/daily-briefing",
-      "topics": [
-        "active"
-      ],
+      "url": "https://github.com/nonojin99/home-dashboard",
+      "topics": [],
+      "archived": false
+    },
+    {
+      "name": "textbook_cards",
+      "days_idle": 0,
+      "last_push": "2026-12-25",
+      "description": "",
+      "url": "https://github.com/nonojin99/textbook_cards",
+      "topics": [],
       "archived": false
     },
     {
@@ -439,12 +433,14 @@
       "archived": false
     },
     {
-      "name": "textbook_cards",
+      "name": "daily-briefing",
       "days_idle": 0,
       "last_push": "2026-12-24",
       "description": "",
-      "url": "https://github.com/nonojin99/textbook_cards",
-      "topics": [],
+      "url": "https://github.com/nonojin99/daily-briefing",
+      "topics": [
+        "active"
+      ],
       "archived": false
     }
   ]
