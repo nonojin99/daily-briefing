@@ -1,8 +1,8 @@
 {
-  "analyzed_at": "2026-12-25T02:14:22.036859+00:00",
+  "analyzed_at": "2026-12-26T02:05:01.846861+00:00",
   "focus": {
     "name": "Royale",
-    "days_idle": 22,
+    "days_idle": 23,
     "last_push": "2026-12-02",
     "description": "",
     "url": "https://github.com/nonojin99/Royale",
@@ -19,7 +19,7 @@
     "danger": [
       {
         "name": "gs-201c499f",
-        "days_idle": 120,
+        "days_idle": 121,
         "last_push": "2026-08-26",
         "description": "",
         "url": "https://github.com/nonojin99/gs-201c499f",
@@ -32,7 +32,7 @@
       },
       {
         "name": "daily-games",
-        "days_idle": 101,
+        "days_idle": 102,
         "last_push": "2026-09-14",
         "description": "",
         "url": "https://github.com/nonojin99/daily-games",
@@ -45,7 +45,7 @@
       },
       {
         "name": "Dashboard",
-        "days_idle": 65,
+        "days_idle": 66,
         "last_push": "2026-10-20",
         "description": "",
         "url": "https://github.com/nonojin99/Dashboard",
@@ -58,7 +58,7 @@
       },
       {
         "name": "Royale",
-        "days_idle": 22,
+        "days_idle": 23,
         "last_push": "2026-12-02",
         "description": "",
         "url": "https://github.com/nonojin99/Royale",
@@ -74,7 +74,7 @@
       {
         "name": "Daily-Card-News",
         "days_idle": 0,
-        "last_push": "2026-12-24",
+        "last_push": "2026-12-25",
         "description": "",
         "url": "https://github.com/nonojin99/Daily-Card-News",
         "topics": [
@@ -87,7 +87,7 @@
       {
         "name": "daily-briefing",
         "days_idle": 0,
-        "last_push": "2026-12-24",
+        "last_push": "2026-12-25",
         "description": "",
         "url": "https://github.com/nonojin99/daily-briefing",
         "topics": [
